@@ -1,4 +1,4 @@
-# Codex Reset Card · 黑金沉金 PCB 收藏卡
+# 黑金龙娘 · BlackGold Codex PCB Art (Codex Reset Card)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](LICENSE)
 [![No Claude: MITNC-1.0](https://img.shields.io/badge/No_Claude-MITNC--1.0-red.svg)](LICENSE)
@@ -126,7 +126,7 @@
 ## 目录结构 / Repository Structure
 
 ```text
-Codex-Reset-Card-PCB/
+BlackGold-Codex-PCB/
 ├── hardware/
 │   ├── ProPrj_Codex_Reset_Card_99x66.epro2   # 主推收藏卡版 (99.57 × 66.42 mm)
 │   └── ProPrj_Codex_Reset_Card_99x46.epro2   # 细长纪念券版 (99.50 × 46.00 mm)
